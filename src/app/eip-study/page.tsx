@@ -1,16 +1,15 @@
 'use client';
-
 import { useState, useMemo } from 'react';
 
-import Header from '../../components/header';
-import Footer from '../../components/footer';
-import Board from '../../components/common/board';
-import CommonModal from '../../components/common/modal';
-import ContentRenderer from '../../components/common/codeRenderer';
-import QuizList from '../../components/common/quiz';
-import Pagination from '../../components/common/pagination';
+import Header from '@/components/header';
+import Footer from '@/components/footer';
+import Board from '@/components/common/board';
+import CommonModal from '@/components/common/modal';
+import ContentRenderer from '@/components/common/codeRenderer';
+import QuizList from '@/components/common/quiz';
+import Pagination from '@/components/common/pagination';
 
-import { studyBoardData, StudyBoardItem } from '../../lib/data/eip-study';
+import { studyBoardData, StudyBoardItem } from '@/lib/data/eip-study';
 import styles from './page.module.css';
 
 const PAGE_SIZE = 10;
@@ -72,7 +71,7 @@ export default function EipStudy() {
                         <div className={styles.detailPageInner}>
                         <section className={styles.detailPageHeader}>
                               <h1>정보처리기사 공부방</h1>
-                              <p>8/15 정보처리기사 시험 준비방입니다.</p>
+                              <p>정보처리기사 시험 준비방입니다.</p>
                         </section>
 
                         <section className={styles.detailPageContent}>
