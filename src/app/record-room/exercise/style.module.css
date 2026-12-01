@@ -1,10 +1,240 @@
 .section {
-    padding: 40px 0;
+      padding: 30px 0;
 }
 
-.placeholder {
-    text-align: center;
-    color: #9ca3af;
-    font-size: 14px;
+.header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
 }
-   
+
+.title {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 700;
+      color: #111827;
+}
+
+.description {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: #9ca3af;
+}
+
+.uploadButton,
+.submitButton {
+      padding: 11px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #333;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+}
+
+.fileInput {
+      display: none;
+}
+
+.uploadForm {
+      padding: 24px;
+      margin-bottom: 24px;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+}
+
+.uploadForm h3 {
+      margin: 0 0 20px;
+      font-size: 18px;
+      color: #111827;
+}
+
+.previewArea {
+      width: 100%;
+      max-height: 400px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #f3f4f6;
+}
+
+.previewArea img {
+      display: block;
+      width: 100%;
+      max-height: 400px;
+      object-fit: contain;
+}
+
+.formGroup {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 18px;
+}
+
+.formGroup label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #374151;
+}
+
+.formGroup input,
+.formGroup select,
+.formGroup textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 7px;
+      font-size: 14px;
+      outline: none;
+      box-sizing: border-box;
+}
+
+.formGroup input:focus,
+.formGroup select:focus,
+.formGroup textarea:focus {
+      border-color: #2563eb;
+}
+
+.formGroup textarea {
+      resize: vertical;
+}
+
+.formActions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 24px;
+}
+
+.cancelButton {
+      padding: 11px 18px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      background: #fff;
+      color: #4b5563;
+      font-size: 14px;
+      cursor: pointer;
+}
+
+.summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      color: #6b7280;
+      font-size: 14px;
+}
+
+.summary strong {
+      color: #111827;
+      font-size: 20px;
+}
+
+.gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+}
+
+.galleryItem {
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      background: #fff;
+}
+
+.galleryItem img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+}
+
+.galleryInfo {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px;
+}
+
+.galleryInfo strong {
+      color: #111827;
+      font-size: 15px;
+}
+
+.galleryInfo span {
+      color: #9ca3af;
+      font-size: 12px;
+}
+
+.galleryInfo p {
+      margin: 4px 0 0;
+      color: #6b7280;
+      font-size: 13px;
+      white-space: pre-wrap;
+      word-break: break-word;
+}
+
+.empty {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 250px;
+      border: 1px dashed #d1d5db;
+      border-radius: 12px;
+      color: #9ca3af;
+}
+
+.emptyIcon {
+      margin-bottom: 12px;
+      font-size: 36px;
+}
+
+.empty p {
+      margin: 0 0 8px;
+      color: #4b5563;
+      font-size: 15px;
+      font-weight: 600;
+}
+
+.empty span:last-child {
+      font-size: 13px;
+}
+
+@media (max-width: 768px) {
+      .header {
+            align-items: flex-start;
+            gap: 12px;
+      }
+
+      .title {
+            font-size: 21px;
+      }
+
+      .uploadButton {
+            padding: 9px 12px;
+            white-space: nowrap;
+      }
+
+      .gallery {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+      }
+
+      .uploadForm {
+            padding: 16px;
+      }
+}
+
+@media (max-width: 400px) {
+      .gallery {
+            grid-template-columns: 1fr;
+      }
+}
