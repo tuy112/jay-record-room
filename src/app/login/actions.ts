@@ -25,12 +25,7 @@ export async function login(formData: FormData) {
 
             const result = await response.json();
 
-            console.log("**백엔드 응답**");
-            console.log("HTTP 상태:", response.status);
-            console.log("응답 데이터:", result);
-
             if (!response.ok) {
-                  console.error("**로그인 실패**", result);
                   redirect("/login");
             }
 
@@ -52,7 +47,7 @@ export async function login(formData: FormData) {
                   secure: false,
             });
 
-            console.log("[로그인 성공]");
+            console.log("로그인 성공");
 
       } catch (error) {
             if (error instanceof Error && error.message === "NEXT_REDIRECT") {
